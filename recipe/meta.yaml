@@ -3,7 +3,7 @@
 
 package:
   name: r-chunked
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9f4923d85b621d1c7d867cbf7b9952da5ee970b58ec60dc0a49ef931dfaeb392
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
